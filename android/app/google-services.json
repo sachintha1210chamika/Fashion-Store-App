@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "129593071929",
+    "project_id": "sachintha-chamika",
+    "storage_bucket": "sachintha-chamika.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129593071929:android:d7df8b9ca03a594cbff0e8",
+        "android_client_info": {
+          "package_name": "com.example.fashion_store_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3EE_NhaUohMuovDGkqWPsm1UVspe2NrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
